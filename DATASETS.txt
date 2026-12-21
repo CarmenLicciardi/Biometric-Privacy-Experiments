@@ -1,0 +1,10 @@
+Datasets
+
+The datasets used in this project are listed below:
+
+1. DemogPairs – Publicly available dataset. The link to access the dataset is provided in the paper.
+
+2. Synthetic Gender Dataset – Available at the following external link:
+   https://drive.google.com/file/d/1AqMwmaH6TRErRNThkl8pAfUHjnFiw6lv/view?usp=sharing
+
+3. Synthetic Faces Dataset – Included directly in this GitHub repository.
